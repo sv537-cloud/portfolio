@@ -30,5 +30,5 @@ My design process and calculations for a lightweight 12 m pedestrian truss bridg
 
 [View my handwritten calculations (PDF)]({{ "/assets/truss-hand-calcs.pdf" | relative_url }})
 
-<iframe src="{{ '/assets/Truss hand calcs.pdf' | relative_url }}" width="100%" height="900"></iframe>
+<iframe src="{{ '/assets/truss-hand-calcs.pdf' | relative_url }}" width="100%" height="900"></iframe>
 
